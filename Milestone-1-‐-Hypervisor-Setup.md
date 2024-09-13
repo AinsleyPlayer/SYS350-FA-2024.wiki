@@ -266,7 +266,7 @@ We will first see what our IP address is by using the `ip a` command or the `ifc
 
 We need to change the IP address, so start out by going to settings to edit the connection
 
-![image](https://github.com/user-attachments/assets/5dfebb01-3106-44b2-9c75-ca7fbdef899c)
+![image](https://github.com/user-attachments/assets/b0f6fbc8-14d0-4e58-839a-c6ffaf81388e)
 
 
 Right click on “Wired connection 1” and then do that a second time, and you’re all set!
