@@ -232,7 +232,13 @@ Once the reboot is complete we will be setting up the IPv4, WAN and LAN
 
 ![image](https://github.com/user-attachments/assets/d431021b-9432-401b-b67d-e6504b308d31)
 
-![image](https://github.com/user-attachments/assets/0f942983-f848-451c-901b-76f7221e8f57)
+![image](https://github.com/user-attachments/assets/7e2646b2-78c3-48de-88d7-dd55b11fa756)
+
+
+We will be going to 10.0.17.2 on our LAN box (this will bring us to the pFsense website where we can configure our firewall (the default username is admin and default password is pfsense)
+
+![image](https://github.com/user-attachments/assets/871abba2-85ce-4d2b-9901-3e71c4c9767f)
+
 
 
 ***
