@@ -1,5 +1,7 @@
 Welcome to milestone 2, there are several different sections in this lab, and many of it will take a while.
 
+Note: So, my MGMT box kept booting into live mode. Due to the box booting like that, every time I turned off my box, it immediately reset. Thanks to Ryan, he figured out the issue of how it was booting and managed to fix it. He had to change how it booted and then change how it was connected. It had connected wrong in the first place because the previous student didn’t nuke their box correctly. Ryan also showed me how to delete all of the data left over, so my datastore 2 is now no longer completely full!
+
 # Step 1 - Add Server 19 and VSCA ISOs to DataStore
 
 We are going to start out by adding Server 19 and VCSA ISOs to our datastore 2 -  these can be found in cyber share. Click upload when you are in your ISO folder
@@ -409,4 +411,4 @@ And click finish, this will take a while.
 
 
 
-Note: So, my MGMT box kept booting into live mode. Due to the box booting like that, every time I turned off my box, it immediately reset. Thanks to Ryan, he figured out the issue of how it was booting and managed to fix it. He had to change how it booted and then change how it was connected. It had connected wrong in the first place because the previous student didn’t nuke their box correctly. Ryan also showed me how to delete all of the data left over, so my datastore 2 is now no longer completely full!
+
