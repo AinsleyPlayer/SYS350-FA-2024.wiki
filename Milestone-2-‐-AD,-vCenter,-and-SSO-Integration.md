@@ -411,4 +411,57 @@ And click finish, this will take a while.
 
 
 
+***
+
+## Stage 2 of Setup
+
+Click next to start Stage 2 
+
+
+![image](https://github.com/user-attachments/assets/7db2ab78-de8b-49f7-abe6-b99e4b7d4670)
+
+
+Change your time settings to NTP and to pool.ntp.org (make sure NTP is running, you can do this in the services section of Host)
+
+
+![image](https://github.com/user-attachments/assets/4816aa36-19fa-4d87-8bef-9600c0bf6395)
+
+
+I was given a login pop up, so log in when asked
+
+
+![image](https://github.com/user-attachments/assets/4f06ac13-3379-4c9a-bea0-789ed4e632f2)
+
+
+For SSO Configuration, we will be adding a domain name (vsphere.local) and setting a password, which I am using the same password as before
+
+
+![image](https://github.com/user-attachments/assets/7221c018-6600-4bd4-a662-9b7d77174783)
+
+
+And we will not be joining the CEIP
+
+
+![image](https://github.com/user-attachments/assets/f09a9b01-e2b9-4d3d-81b5-7bad32fba00b)
+
+
+And now we check that everything looks good
+
+
+![image](https://github.com/user-attachments/assets/c36fa21d-8b67-4981-92c8-f5cd39363b0a)
+
+
+![image](https://github.com/user-attachments/assets/c27a4516-d4dd-412c-879c-696d7bbc16ee)
+
+
+And click okay
+
+
+![image](https://github.com/user-attachments/assets/0bcc8469-526b-4982-9cad-14348a7ff60e)
+
+
+
+***
+
+
 
