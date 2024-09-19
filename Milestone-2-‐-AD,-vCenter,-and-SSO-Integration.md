@@ -355,6 +355,11 @@ And install
 Click next
 
 
+***
+
+## Stage 1 of Setup
+
+
 ![image](https://github.com/user-attachments/assets/7cbab6c0-348f-4088-8cb8-e0bb9fb21af0)
 
 
