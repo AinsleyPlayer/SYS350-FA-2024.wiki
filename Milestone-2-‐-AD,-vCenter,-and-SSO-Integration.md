@@ -460,8 +460,270 @@ And click okay
 ![image](https://github.com/user-attachments/assets/0bcc8469-526b-4982-9cad-14348a7ff60e)
 
 
+Success! - Click on the link or type in the URL in your mgmt browser
+
+
+
+![image](https://github.com/user-attachments/assets/b6fcc032-c37b-4f55-8b24-a260767c4808)
+
+
 
 ***
+
+Now we will update vCenter
+
+(I downloaded and used Chrome for this)
+
+
+![image](https://github.com/user-attachments/assets/383af3a4-acd2-4c59-a581-720e9a8ad66e)
+
+
+We will click Launch vSphere Client and log it with our [administrator@vsphere.local](mailto:administrator@vsphere.local) account
+
+
+![image](https://github.com/user-attachments/assets/b539f122-dd43-4d79-a6d5-73eece49b484)
+
+
+I had to update my license key as the one for this box was expired, which was given at the start of the semester.
+
+Now we want to update, which means we will go to a management interface, aka https://vcenter01-ainsley.ainsley.local:5480/
+
+
+![image](https://github.com/user-attachments/assets/f22e6d86-dfcf-4af5-ba01-f85271c9bd34)
+
+
+We will log in with root
+
+
+![image](https://github.com/user-attachments/assets/91c9913c-5af4-4c8b-9466-aea1d0091f8f)
+
+
+
+(Make sure that your Time is correct before we update)
+
+Now go to Update, and we will look for any CD ROM + URL updates
+
+
+![image](https://github.com/user-attachments/assets/6132da60-5d20-48dc-8908-75d8b362434f)
+
+
+And use this version 
+
+
+![image](https://github.com/user-attachments/assets/abf9848a-f427-428e-b6fb-1e52011d2b88)
+
+
+Then click stage and install
+
+
+![image](https://github.com/user-attachments/assets/2168213a-e450-4542-9f76-2e0012905b43)
+
+
+Accept
+
+
+![image](https://github.com/user-attachments/assets/888ee4b0-240e-4cd8-a581-83416070f06a)
+
+
+
+Do not join
+
+
+![image](https://github.com/user-attachments/assets/5d24fe5c-e237-48bd-898d-0d99ec1f87ed)
+
+
+
+And lastly 
+
+
+
+![image](https://github.com/user-attachments/assets/8548f620-fe49-4204-b204-26d309aa4858)
+
+
+(This will take around 20 minutes)
+
+
+
+***
+
+
+We will now be creating a Datacenter in vsphere and naming it SYS350
+
+
+![image](https://github.com/user-attachments/assets/c380d59d-5333-4ec9-8821-1278b1188431)
+
+
+![image](https://github.com/user-attachments/assets/3454ce05-17b0-4716-8054-2175db88a62d)
+
+
+Now click into that Datacenter and create a new host
+
+
+![image](https://github.com/user-attachments/assets/98f6190e-22de-4c3a-ba96-63dc47ec02d9)
+
+
+And add our super as the new host
+
+
+![image](https://github.com/user-attachments/assets/8e64b241-ed6f-4761-a26d-d6ff32bcdc92)
+
+
+![image](https://github.com/user-attachments/assets/4830faa0-d9d7-4425-96e6-da952220d73f)
+
+
+
+And when a popup for a certificate comes up, click yes
+
+Now we can see all of the details
+
+
+![image](https://github.com/user-attachments/assets/a04f31d7-6eaf-4674-a64c-9c738dda114d)
+
+
+
+(There were no instructions regarding 4. Host lifecycle, 5. Image, so I left them as is)
+
+
+Leave the license for now
+
+
+![image](https://github.com/user-attachments/assets/e3ccfece-af0b-42a6-aff1-966fc6835149)
+
+
+Keep Lockdown mode disabled for now
+
+
+![image](https://github.com/user-attachments/assets/037e650d-4b74-46ed-8543-aeed14346ed2)
+
+
+It will go in the only Datacenter we have
+
+
+![image](https://github.com/user-attachments/assets/18046ffb-4efd-48a0-88b0-5fd68d446da6)
+
+
+
+***
+
+
+We will now manage our license (currently I have no ESXi license that works but I will probably ask someone else to use theirs if possible)
+
+Now click into Assets, and click on vcenter01
+
+
+![image](https://github.com/user-attachments/assets/bfb94ae0-b33f-4276-b5a4-0f5da42058b4)
+
+
+And assign our license to it 
+
+
+![image](https://github.com/user-attachments/assets/744a4ece-236d-4114-9b8b-2d6e9e17156d)
+
+
+## Deliverable 2
+
+Screenshot showing current vCenter version 
+
+
+![image](https://github.com/user-attachments/assets/f0be7213-e50d-4d88-80f0-d2f3d1b81325)
+
+
+vCeter license (this is the only one I have)
+
+
+![image](https://github.com/user-attachments/assets/d46a1566-3d5a-4843-b4b6-da8f6edbc30a)
+
+
+
+***
+
+
+### Step 4: SSO Configuration
+
+
+I did this before, but if you haven’t already, add vCenter to your domain
+
+
+![image](https://github.com/user-attachments/assets/a2f7e858-4456-4176-8a7b-904db86c0fa9)
+
+
+Now we will go to Administration>Single Sign On>Configuration> Active Directory Domain
+
+
+![image](https://github.com/user-attachments/assets/f6fba3d3-01e1-485c-b7c4-8a26c04d52de)
+
+
+Join AD
+
+
+![image](https://github.com/user-attachments/assets/56619dc8-9253-4b56-a77b-5effe56b9a53)
+
+
+And add your info 
+
+
+![image](https://github.com/user-attachments/assets/abae8163-eec2-4087-9605-87ee1c218288)
+
+
+You will then need to reboot the node, which will take a while.
+
+
+![image](https://github.com/user-attachments/assets/075e0f3f-5c06-4c70-bf0f-dad6ace02951)
+
+
+
+Now add the identity source
+
+
+![image](https://github.com/user-attachments/assets/efc2a8ae-b2e6-48e2-8a8a-b5c4e8b80ac9)
+
+
+![image](https://github.com/user-attachments/assets/85b0452e-336e-4b54-81b0-e97a110c922f)
+
+
+
+***
+
+We will lastly be adding ainsley.local Domain Admins to the vCenter admins group
+
+![image](https://github.com/user-attachments/assets/cb0d50c0-f135-4d4a-a7b2-c0118dcf6cd4)
+
+
+![image](https://github.com/user-attachments/assets/b5df9233-d885-487f-b24d-996f4e36eff5)
+
+
+Click on Administrators and then click edit
+
+
+![image](https://github.com/user-attachments/assets/bf1e2e12-92f0-4865-959a-d72866afef76)
+
+
+And add Domain Admins (make sure the Add Members is set to ainsley.local)
+
+
+![image](https://github.com/user-attachments/assets/cb691690-59cf-41fd-9d62-089a22ff28d1)
+
+
+Now log out, and log back in using your named domain admin account (ainsley-adm)
+
+
+![image](https://github.com/user-attachments/assets/6ccc46a2-bfeb-4c23-a264-c2e1dc8f5ba8)
+
+
+![image](https://github.com/user-attachments/assets/4d09db0f-dead-4091-9a51-47487434e1a4)
+
+
+## Deliverable 3
+
+
+Provide a screenshot showing your named domain administrator login in the upper right of the vCenter UI.
+(I had to also add ainsley-adm to the admin group because I was getting issues)
+
+
+![image](https://github.com/user-attachments/assets/e430f567-49d8-4ed5-b6c6-ee6e63d6bd65)
+
+
+![image](https://github.com/user-attachments/assets/bccac5b7-b361-4f78-a023-356f309256a0)
 
 
 
