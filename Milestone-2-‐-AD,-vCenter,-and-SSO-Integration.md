@@ -638,7 +638,7 @@ vCeter license (this is the only one I have)
 ***
 
 
-### Step 4: SSO Configuration
+#  Step 4: SSO Configuration
 
 
 I did this before, but if you haven’t already, add vCenter to your domain
