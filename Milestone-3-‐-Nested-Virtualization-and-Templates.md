@@ -84,6 +84,15 @@ Connect it to our super
 
 
 
+The template is fine
+
+
+![image](https://github.com/user-attachments/assets/c3347f56-775f-423a-a7c4-219a51b3aa0e)
+
+
+Accept the agreements
+
+
 
 
 
