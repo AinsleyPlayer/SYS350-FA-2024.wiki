@@ -65,7 +65,7 @@ We should now be able to install the ESXi appliance using an OVA template file -
 We will now deploy the template
 
 
-![{56B645E3-C2FE-4613-82B1-CE83905AAB66}](https://github.com/user-attachments/assets/870c0846-7c0b-48db-a52d-4ca3ee3e4a32)
+![{DDCA844D-A16B-4687-9542-A7A50C2337B6}](https://github.com/user-attachments/assets/5eef2f77-89f8-4081-8e24-3247786bc7d6)
 
 
 ![image](https://github.com/user-attachments/assets/763a0ab5-ba9a-4306-b5a5-abdcf32625e3)
@@ -93,10 +93,10 @@ The template is fine
 Accept the agreements
 
 
-And select datastore 2 as that is the one that has our Vcenter info - and select thin provision
+And select datastore 1 as datastore 2 is mean to women and Ryan in stem - and select thin provision
 
 
-![{F8FC5C2F-7973-4488-8AAA-A5150E2BF94F}](https://github.com/user-attachments/assets/6c7b7c57-a5e7-4188-8dcb-7feeb95c9258)
+![{884063F6-0DE0-478E-8D94-AD0B53200B01}](https://github.com/user-attachments/assets/e96bb584-a23b-49e5-9027-0010eaeae76c)
 
 
 
@@ -127,3 +127,24 @@ For the Customize template, we will configure it as follows
 
 
 Then click finish.
+
+We will now complete the exact same steps above and make two more and name them nested2 and nested3.
+
+
+![{2BD27D86-14E7-41BB-91AF-9DA8ADC0CACA}](https://github.com/user-attachments/assets/dc094714-e016-4136-b0b4-e0a75b13cfb1)
+
+
+![{20F84703-F822-4B6E-8257-42FDB65E183F}](https://github.com/user-attachments/assets/18b84de4-da9f-4b24-8c46-de7739c95f49)
+
+
+
+***
+
+
+
+We now need to edit the vSwitch settings via ESXi ( we can do this within ESXi Host Client > Networking > 350 Internal > Edit Settings)
+
+
+![{CB3C2485-9919-402D-A4E8-DFF8CFD3E82E}](https://github.com/user-attachments/assets/1afd9caa-0cc8-4183-a743-8613b6b63a98)
+
+
