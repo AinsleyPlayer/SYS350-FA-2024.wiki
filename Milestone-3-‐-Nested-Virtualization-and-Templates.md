@@ -123,4 +123,7 @@ For the Customize template, we will configure it as follows
 ![{B5F0D352-AF1C-46B5-A20C-4C398246B9B4}](https://github.com/user-attachments/assets/d138929b-b1df-485c-ac80-c8821a250149)
 
 
+![{29C1DADC-6832-4B0F-8360-55508C5FC46A}](https://github.com/user-attachments/assets/1f1a636e-ac42-4685-83e1-fe8d00a04e77)
 
+
+Then click finish.
