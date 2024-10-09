@@ -148,3 +148,9 @@ We now need to edit the vSwitch settings via ESXi ( we can do this within ESXi H
 ![{CB3C2485-9919-402D-A4E8-DFF8CFD3E82E}](https://github.com/user-attachments/assets/1afd9caa-0cc8-4183-a743-8613b6b63a98)
 
 
+
+***
+
+
+
+Power on all of the nested VMS, then add their IPs to new hosts in host view
