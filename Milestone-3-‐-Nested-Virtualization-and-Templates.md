@@ -172,3 +172,22 @@ Screenshot showing my four hypervisors (nested and virtual)
 
 ## Step 1
 
+
+![image](https://github.com/user-attachments/assets/c5d4688b-a7f2-4832-9f47-c7cea71b3336)
+
+
+Install
+
+
+![image](https://github.com/user-attachments/assets/4a3c8ffa-e673-4604-8fea-48be2810cb5d)
+
+
+Add a new scope
+
+
+![image](https://github.com/user-attachments/assets/f01a6708-8356-4048-bac6-b83966be347a)
+
+
+![image](https://github.com/user-attachments/assets/80fb6770-3063-4007-be9a-6ad5e142c1ab)
+
+
