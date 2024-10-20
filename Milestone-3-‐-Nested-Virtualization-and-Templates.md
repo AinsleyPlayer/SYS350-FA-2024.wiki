@@ -163,5 +163,12 @@ Screenshot showing my four hypervisors (nested and virtual)
 ![image](https://github.com/user-attachments/assets/82c780bf-9951-44f2-beff-fc5c554f9609)
 
 
+***
 
+
+
+# Part 2: Templates (Convert VM to Template, then clone)
+
+
+## Step 1
 
