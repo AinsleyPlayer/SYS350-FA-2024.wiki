@@ -191,3 +191,13 @@ Add a new scope
 ![image](https://github.com/user-attachments/assets/80fb6770-3063-4007-be9a-6ad5e142c1ab)
 
 
+![image](https://github.com/user-attachments/assets/b419916f-400c-4e04-ba7c-88866fb5de28)
+
+
+![image](https://github.com/user-attachments/assets/57f6b272-b1aa-48b8-9769-1008519fe32b)
+
+
+![image](https://github.com/user-attachments/assets/d6cc2580-5cae-489e-8e35-a0f16437dfee)
+
+
+
