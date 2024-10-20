@@ -154,3 +154,14 @@ We now need to edit the vSwitch settings via ESXi ( we can do this within ESXi H
 
 
 Power on all of the nested VMS, then add their IPs to new hosts in host view
+
+
+## Deliverable 2
+
+Screenshot showing my four hypervisors (nested and virtual)
+
+![image](https://github.com/user-attachments/assets/82c780bf-9951-44f2-beff-fc5c554f9609)
+
+
+
+
