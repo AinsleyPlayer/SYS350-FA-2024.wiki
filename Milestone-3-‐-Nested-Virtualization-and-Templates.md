@@ -201,3 +201,39 @@ Add a new scope
 
 
 
+***
+
+Create a new Ubuntu VM as we did in the first lab.
+
+
+
+***
+
+
+We will now need to allow 443 traffic on our ESXi firewall
+
+Hosts>Super29>Firewall>Configure
+
+click 'Outgoing' and check all and click okay.
+
+
+![{683D270E-64AA-4414-B17C-CB0617A2BC25}](https://github.com/user-attachments/assets/111db229-71f6-44fd-99c2-7f50e03d126f)
+
+
+***
+
+
+We will be turning on SSH on our ESXi host 
+
+![{7762A49D-04F7-4425-9641-8528634214B9}](https://github.com/user-attachments/assets/a527c912-34fd-47f1-8d0c-3e4b4b6e9e3a)
+
+and ssh into our super box 
+
+![{E431713F-B8BC-48C5-8972-721E72BDB612}](https://github.com/user-attachments/assets/0b332f53-f7e1-412e-8bd1-9cf8d86c337a)
+
+
+we will now CD into /vmfs/volumes/datastore2-super29 and run the following command
+
+![{40003F28-BEB9-45F9-859A-AE6E86E4ABCC}](https://github.com/user-attachments/assets/203c1f00-6334-47ef-b8c6-a4164df37c1a)
+
+
