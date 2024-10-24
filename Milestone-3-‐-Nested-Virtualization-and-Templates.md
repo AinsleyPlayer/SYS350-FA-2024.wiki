@@ -237,3 +237,9 @@ we will now CD into /vmfs/volumes/datastore2-super29 and run the following comma
 ![{40003F28-BEB9-45F9-859A-AE6E86E4ABCC}](https://github.com/user-attachments/assets/203c1f00-6334-47ef-b8c6-a4164df37c1a)
 
 
+We will now enter back into our VCenter and make a new VM and use the ISO we just downloaded for it
+
+![image](https://github.com/user-attachments/assets/5df1c208-279d-47e1-a6b6-b7ca8bcde940)
+
+
+![image](https://github.com/user-attachments/assets/cfd8051e-21b6-4dee-b5bf-098bf2845dd3)
