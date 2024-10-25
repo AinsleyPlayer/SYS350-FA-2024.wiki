@@ -203,6 +203,8 @@ Add a new scope
 
 ***
 
+## Step 2
+
 Create a new Ubuntu VM as we did in the first lab.
 
 
@@ -243,3 +245,88 @@ We will now enter back into our VCenter and make a new VM and use the ISO we jus
 
 
 ![image](https://github.com/user-attachments/assets/cfd8051e-21b6-4dee-b5bf-098bf2845dd3)
+
+
+Change our IP so that it work with our DHCP
+
+![image](https://github.com/user-attachments/assets/569599cc-eb4b-4b03-9da5-01e3154e9545)
+
+
+![image](https://github.com/user-attachments/assets/1e0ef0dd-c8c2-4199-a981-b834151a3cf2)
+
+
+if VM ware tools aren't already, install them now 
+
+
+![image](https://github.com/user-attachments/assets/eeae3edf-f801-44dc-9c8a-f02a0d39920f)
+
+
+and install pearl if not already installed -  to see if it's installed I went to /bin and used the ls command and searched for it
+
+
+![image](https://github.com/user-attachments/assets/0445bc0f-a90e-477e-b66b-fdcd6e29e004)
+
+
+We will power off the VM, remove the CD and point it to host device - then take a snapshot and call it base
+
+
+![image](https://github.com/user-attachments/assets/af996ed5-9c40-4734-94cd-238bcc487a2f)
+
+
+
+***
+
+
+## Step 3
+
+Convert your VM to a template
+
+
+![image](https://github.com/user-attachments/assets/f5daae29-60ec-445c-a57b-c536d80e5159)
+
+
+We will be going to VM Customization Specifications via Menu>Policies and Profiles>VM Customization Specifications
+
+
+![image](https://github.com/user-attachments/assets/78e5dd36-d03e-427e-9e92-27e57806da8d)
+
+
+
+***
+
+## Step 4
+
+
+We will now be creating a new VM from our template
+
+
+![image](https://github.com/user-attachments/assets/da23e1f5-c937-43ac-8649-70cdf0ccb3ce)
+
+
+![image](https://github.com/user-attachments/assets/64858f6f-c52a-41a6-a410-d3c4dc73803f)
+
+
+![image](https://github.com/user-attachments/assets/63658f39-8fa4-4a68-828c-3bc471ee752d)
+
+
+![image](https://github.com/user-attachments/assets/43ca0627-9450-4c5f-abe7-00a20c2c544a)
+
+
+## Deliverable 3 - Screenshot showing cloning task in the vCenter Task Console of successful deployment
+
+
+![image](https://github.com/user-attachments/assets/8cceb298-7d50-4eac-b80f-8a06b962077d)
+
+
+
+***
+
+
+## Step 5
+
+We will now be downloading a Rocky8 VM ISO and do the same thing we had done above but with this
+
+
+![image](https://github.com/user-attachments/assets/b5e82764-3faa-4730-b19c-742ff699d1f0)
+
+
