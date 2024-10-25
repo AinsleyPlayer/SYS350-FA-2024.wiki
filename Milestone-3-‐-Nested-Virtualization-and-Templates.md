@@ -330,3 +330,24 @@ We will now be downloading a Rocky8 VM ISO and do the same thing we had done abo
 ![image](https://github.com/user-attachments/assets/b5e82764-3faa-4730-b19c-742ff699d1f0)
 
 
+Now create a new VM and configure as needed, then turn off the box and switch back CD to Client Device
+
+
+![image](https://github.com/user-attachments/assets/da1abf2a-1249-4435-8844-9d4813e3536d)
+
+
+Now create a new specification
+
+
+![image](https://github.com/user-attachments/assets/57db8d9b-7fa3-4b13-ab18-25fff1d0fb0a)
+
+
+![image](https://github.com/user-attachments/assets/8007a2b7-0ba0-4316-9542-11225485a789)
+
+
+Convert to template
+
+
+
+
+
