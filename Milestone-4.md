@@ -60,6 +60,9 @@ https://champlain.instructuremedia.com/embed/f4244a93-fedb-452c-9547-9119b67f0b4
 https://champlain.instructuremedia.com/embed/18ca5318-c0e6-4bad-9cbf-f4261cc0ae2b
 
 
+![image](https://github.com/user-attachments/assets/ee68dde5-1c1b-4592-91f3-3b69c9965406)
+
+
 Code for these:
 
 https://github.com/AinsleyPlayer/Sys350/tree/main/Py
