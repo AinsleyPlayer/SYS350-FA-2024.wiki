@@ -27,3 +27,6 @@ Attempted to get the firewall fully working (Should work fully in theory) ![{C52
 ![{844243B3-BCE2-43A8-9CEA-F1C391109489}](https://github.com/user-attachments/assets/1f22f720-ffb4-446e-b7a4-7ca0366c2302)
 
 Reflection: We ended up getting Rocky and DMZ to run fine, but still had issues with the Xubuntu box, despite being able to ping both from another box. We also ran into the issue of everything now permanently saying that every one of Riley's Boxes had disconnected. 
+
+https://champlain.instructuremedia.com/embed/da87b931-a86f-4bc9-84e0-ceffa46dfdfa
+https://champlain.instructuremedia.com/embed/444001b8-6890-4602-86da-366d016c5137
