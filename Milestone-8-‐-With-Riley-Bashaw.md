@@ -26,3 +26,12 @@ And click on the USB
 ![{8A70B87D-B10D-4DED-A020-C269AE370DCB}](https://github.com/user-attachments/assets/9343d23b-3516-4f9c-9616-71b89bcb8d2b)
 
 
+And run through the installer - do not connect to the internet
+
+
+![{51241822-EBD2-40FD-89E1-032EC8585768}](https://github.com/user-attachments/assets/24203c69-9a39-4040-bb5e-d9b809ac3909)
+
+
+![{94A4CD1E-D2E3-43CD-9E6A-7718143CC68F}](https://github.com/user-attachments/assets/e8a7537d-5738-4285-9961-b1758b065457)
+
+
