@@ -1,29 +1,29 @@
 Started off by creating my additional vswitches, MGMT and DMZ.
 
-{76644EA3-D937-4544-A0CD-1C32A0E87683}
+![{628DFE38-EB33-4AF1-B6E3-83DA160CF6FD}](https://github.com/user-attachments/assets/d69bc54c-7f4d-4f69-8ae9-2fd5e13046b5)
 
 Connected them to PFSense
 
-{6F4CC332-86B4-4D09-B77A-41CA04BCBF13}
+![{220DDD65-CB03-467C-81D2-73F9E0DCA89E}](https://github.com/user-attachments/assets/1dec0e7e-981e-4692-b2e1-7e425b1f0cca)
 
-Configure DMZ and MGMT with IPs for the lan: {9CF055DC-23E7-485D-AAA8-4FC7E9CEA830}
+Configure DMZ and MGMT with IPs for the lan: ![{84C1DDEC-70AB-4FB7-8FC6-AA022FDEF1B5}](https://github.com/user-attachments/assets/92b8b93e-7246-4da1-ad4f-bad60bb8c471)
 
 Create users for the groups sysadmin and webdev all within your AD Users and Computers:
 
-{6D8074A5-8891-4E8F-B4E0-7067A2AF0709}
+![{8702BA8E-5BD4-4D3A-B1E1-DC43667F5F26}](https://github.com/user-attachments/assets/6b890538-6224-4241-86c7-9a767a0d114e)
 
-{EE34BF72-527F-4002-8858-0F7834021628}
+![{1852C5A5-882A-46C2-9133-DDAD06249B59}](https://github.com/user-attachments/assets/904cbae6-5a6b-4d2e-92ec-cb2bae55d225)
 
-{A9EDEE6C-BC0A-44CF-B301-31A20CC73039}
+![{3CDCF7FB-72BF-4AA6-917D-17EC204F38E3}](https://github.com/user-attachments/assets/55404d0e-5da9-41e0-af20-72f3a8efed39)
 
-{BF7A7315-5A68-42E3-B9AD-38F6AC9E44CE}
+![{4AD35BB5-FE73-4093-853D-37BD437EDF2A}](https://github.com/user-attachments/assets/dc8c14c2-ad6c-4f0d-a8b6-5956903fc1c6)
 
-Folders for cloned vms. {71733C89-D4E3-4CC4-9443-51C88A7879C9}
+Folders for cloned vms. ![{DB9A1CD8-2365-4948-A1E6-00E085B3A8F1}](https://github.com/user-attachments/assets/298a2d7f-d92e-42df-8d07-c596f216a57c)
 
-Attempted to get the firewall fully working (Should work fully in theory) {E05787AA-21CE-441F-A991-D13493D2625F}
+Attempted to get the firewall fully working (Should work fully in theory) ![{C52CA617-C9EE-4E15-8924-65CAFABDD3CD}](https://github.com/user-attachments/assets/627493d9-0d65-40fe-9f50-66ce02e22cb7)
 
-{B5DD3011-5392-4972-A2CF-A465298CE162}
+![{EFF34734-2738-4D3B-B2A9-CC96DF6B8225}](https://github.com/user-attachments/assets/22ed50ea-bf3c-4f9e-b9d7-440488040f5c)
 
-{B38AB2BE-FFC0-482F-BB37-6A9BDFF897EE}
+![{844243B3-BCE2-43A8-9CEA-F1C391109489}](https://github.com/user-attachments/assets/1f22f720-ffb4-446e-b7a4-7ca0366c2302)
 
-Reflection: Tried various times to get the network properly accessible, was able to ping both 10.0.6.2 AND 10.0.5.2 *(DMZ and MGMT) from my other machines but were inaccessible from the cloned VMS. permissions were set properly as you can see and AD accounts and groups. Networks were set up properly per my documentation but something kept going wrong. folders were created and properly set. Firewall was also set up as seen in the above pics. The only reason we couldn't get servers fully going was due to the ongoing networking issue. Fortunately however, most deliverables have been completed and time is limited.
+Reflection: We ended up getting Rocky and DMZ to run fine
